@@ -1,0 +1,52 @@
+body{
+    height: 100vh;
+    margin: 0;
+
+}
+.container{
+    background-color:rgb(222, 247, 248);
+    justify-content: space-between;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    height: 600px;
+    position: relative;
+    
+}
+.left-section{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    width: 500px;
+    height: auto;
+    margin: 30px;
+    position: absolute;
+    margin-top: 50px;
+
+}
+.left-section h1{
+    color: cadetblue;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 3rem;
+    margin-bottom: 40px;
+}
+.left-section input{
+    font-style: italic;
+    
+}
+input,button{
+    padding: 10px;
+    margin: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+button{
+    background-color:#007BFF;
+    color: rgb(255, 255, 255);
+    cursor: pointer;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 17px;
+    font-weight: bold;
+}
+button:hover{
+    background-color: #0056b3;
+}
+#weatherDisplay{
+    margin-top: 20px;
+}
